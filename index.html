@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shipping Rules Engine</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Shipping Rules Engine 🚚</h1>
+
+        <form id="shippingForm">
+
+            <label>Weight (kg):</label>
+            <input type="number" id="weight" required>
+
+            <label>Destination:</label>
+            <select id="destination">
+                <option value="national">National</option>
+                <option value="international">International</option>
+            </select>
+
+            <label>
+                <input type="checkbox" id="isUrgent">
+                Urgent Shipment
+            </label>
+
+            <button type="submit">
+                Calculate Shipping
+            </button>
+
+        </form>
+
+        <div class="result">
+
+            <h2>Result:</h2>
+
+            <p id="shippingType">
+                Shipping Type: -
+            </p>
+
+            <p id="extraCost">
+                Extra Cost: -
+            </p>
+
+        </div>
+
+    </div>
+
+    <script src="js/index.js"></script>
+</body>
+
+</html>
